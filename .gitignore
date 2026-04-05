@@ -1,0 +1,12 @@
+.project
+.dbeaver/.credentials-config.json.bak
+.dbeaver/.data-sources.json.bak
+.dbeaver/.project-metadata.json.bak
+.dbeaver/credentials-config.json
+Scripts/Script-1.sql
+.dbeaver/data-sources.json
+.dbeaver/project-metadata.json
+.dbeaver/project-settings.json
+.settings/org.eclipse.core.resources.prefs
+Diagrams/c.erd
+Scripts/Script.sql
