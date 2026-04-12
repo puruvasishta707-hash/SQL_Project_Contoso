@@ -27,7 +27,7 @@ Query: [1_customer_segmentation.sql](/1_customer_segmentation.sql)
 - Low-value segment (25% of customers) accounts for 2% of revenue ($4.3M)
 
 **Business Insights**
-- High-Vale (66% revenue): Offer premium membership program to 12,372 VIP customers, as losing one customer significantly impacts revenue
+- High-Value (66% revenue): Offer premium membership program to 12,372 VIP customers, as losing one customer significantly impacts revenue
 - Mid-Value (32% revenue): Create upgrade paths through personalized promotions, with potential $66.6M to $135.4M revenue oppurtunity
 - Low-Value (2% revenue): Design re-engagement campaigns and price-sensitive promotions to increase purchase frequency
 
@@ -46,7 +46,7 @@ Query:
 ![Cohort Analysis](/images/2_cohort_analysis.png)
 
 **Key Findings:**
-- Revenue per customer shows an alarming decreasing trend ocer time
+- Revenue per customer shows an alarming decreasing trend over time
     - 2022-2024 cohorts are consistently performing worse than earlier cohorts
     - NOTE: Although net revenue is increasing, this is likely due to a larger customer base, which is not reflective of customer value
 
@@ -69,7 +69,7 @@ Query:
 ![Customer Churn by Cohort Year](/images/3_customer_churn_cohort_year.png)
 
 **Key Findings:**
-- Cohort churn stabilizes at ~90% after 2-3 years, indicating a predictable long-ter retention pattern.
+- Cohort churn stabilizes at ~90% after 2-3 years, indicating a predictable long-term retention pattern.
 - Retention rates are consistently low (8 - 10%) across all cohorts, suggesting retention issues are systemic rather than specific to certain years.
 - Newer cohorts (2022 - 2023) show similar churn trajectories, signaling that without intervention, future cohorts will follow the same pattern.
 
